@@ -6,9 +6,13 @@
 - **归因**：不理想时逐条给出「数值证据 → 原因机理 → 可执行建议」，并单列「已排除的因素」（分层排除法）
 - **产出**：`report.html`、`report.md`、`result.json`、`raw/`（每条命令原始输出，可独立复核）
 
-```
-python3 netcheck.py                    # 标准体检，约 1–2 分钟
-python3 netcheck.py --plan 1000/1000  # 按签约带宽算达成率
-python3 netcheck.py --mode full       # 追加 traceroute / MTU
-python3 netcheck.py --no-ookla        # 跳过第三方测速（更快）
+```shell
+# 标准体检，约 1–2 分钟
+python3 netcheck.py
+# 按签约带宽算达成率
+python3 netcheck.py --plan 1000/1000
+# 追加 traceroute / MTU
+python3 netcheck.py --mode full
+# 跳过第三方测速（更快）
+python3 netcheck.py --no-ookla
 ```
